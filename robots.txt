@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://symbolninjastaple.github.io/fluffy-mod-manager-capcom-game-support-re-eng/sitemap.xml
